@@ -1,0 +1,66 @@
+.containers {
+  width: 100%;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+.containers > .form-wrapper {
+  display: flex;
+  align-items: center;
+  padding: 0.5em 0;
+}
+.form-wrapper > .form-wrap {
+  position: relative;
+  margin-right: auto;
+}
+.form-wrap > input {
+  padding: 0.5em;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+.form-wrap > .btn-delete {
+  display: none;
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  right: 10px;
+  cursor: pointer;
+}
+.form-wrap > .btn-delete.active {
+  display: block;
+}
+.form-wrapper > .btn {
+  background-color: gray;
+  color: white;
+  margin-right: 1em;
+  padding: 0.5em 1em;
+  border-radius: 4px;
+  cursor: pointer;
+}
+.form-wrapper > .btn:hover {
+  background-color: darkgray;
+}
+
+.Wrapper-prd {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  /* background-color: aliceblue; */
+}
+.Wrapper-prd > .wrap-prd {
+  width: 24%;
+  margin: 0.5em 0;
+  text-align: center;
+}
+.Wrapper-prd > .wrap-prd > img {
+  width: 100%;
+  vertical-align: middle;
+  margin-bottom: 0.5em;
+  border: 2px solid white;
+}
+.Wrapper-prd > .wrap-prd > .title {
+  font-size: 1.2em;
+  font-weight: 400;
+}
+.Wrapper-prd > .wrap-prd > .description {
+  font-size: 1em;
+}
